@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Corporate Solutions | User Dashboard</title>
+
+<link rel="stylesheet" href="user-dashboard.css">
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo-section">
+
+            <a href="user-dashboard.html">
+
+                <img src="log.png" alt="logo">
+
+            </a>
+
+        </div>
+
+        <ul>
+
+            <li class="nav-item active" onclick="scrollToSection('dashboard')">
+    My Dashboard
+</li>
+
+<li class="nav-item" onclick="scrollToSection('projects')">
+    My Projects
+</li>
+
+<li class="nav-item" onclick="scrollToSection('tasks')">
+    Tasks
+</li>
+
+<li class="nav-item" onclick="scrollToSection('performance')">
+    Performance
+</li>
+            <!-- <li class="nav-item logout">
+                Logout
+            </li> -->
+
+            <li class="nav-item logout"
+onclick="window.location.href='index.html'">
+    Logout
+</li>
+
+        </ul>
+
+    </aside>
+
+    <!-- MAIN -->
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div class="search-box">
+
+                <input
+                type="text"
+                placeholder="Search projects, tasks..."
+                >
+
+            </div>
+
+            <div class="user-profile">
+
+                <div class="avatar">
+                    U
+                </div>
+
+                <div>
+
+                    <h4>User</h4>
+
+                    <p>user@stackly.com</p>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <section class="welcome-section" id="dashboard">
+
+            <h1>
+                Welcome Back
+            </h1>
+
+            <p>
+                Track your projects, tasks and productivity from one place.
+            </p>
+            <div class="welcome-badge">
+
+    Productivity Score
+
+    <h2>94%</h2>
+
+</div>
+
+        </section>
+        <!-- USER STATS -->
+
+<section class="stats-grid">
+
+    <div class="stat-card">
+
+        <h3>My Tasks</h3>
+
+       <h2 class="counter" data-target="28">0</h2>
+
+        <p>5 pending today</p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <h3>Active Projects</h3>
+
+       <h2 class="counter" data-target="6">0</h2>
+
+        <p>2 nearing deadline</p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <h3>Completed Tasks</h3>
+
+      <h2 class="counter" data-target="124">0</h2>
+
+        <p>+18 this month</p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <h3>Productivity</h3>
+
+       <h2 class="counter" data-target="94">0</h2>
+
+        <p>Excellent performance</p>
+
+    </div>
+
+</section>
+<!-- MY PROJECTS -->
+
+<section class="projects-section" id="projects">
+
+    <h2>My Projects</h2>
+
+    <p>Track your assigned project progress.</p>
+
+    <div class="project-card">
+
+        <h3>Corporate Website Redesign</h3>
+
+        <div class="progress-bar">
+
+            <div class="progress-fill progress80"></div>
+
+        </div>
+
+        <span>80% Complete</span>
+
+    </div>
+
+    <div class="project-card">
+
+        <h3>Employee Portal</h3>
+
+        <div class="progress-bar">
+
+            <div class="progress-fill progress65"></div>
+
+        </div>
+
+        <span>65% Complete</span>
+
+    </div>
+
+    <div class="project-card">
+
+        <h3>CRM Dashboard</h3>
+
+        <div class="progress-bar">
+
+            <div class="progress-fill progress90"></div>
+
+        </div>
+
+        <span>90% Complete</span>
+
+    </div>
+
+</section>
+<!-- TODAY TASKS -->
+
+<section class="tasks-section" id="tasks">
+
+    <h2>Today's Tasks</h2>
+
+    <p>Manage your daily responsibilities and deadlines.</p>
+
+    <div class="task-item">
+
+        <input type="checkbox">
+
+        <span>Complete Homepage UI Improvements</span>
+
+        <small>Today</small>
+
+    </div>
+
+    <div class="task-item">
+
+        <input type="checkbox">
+
+        <span>Update Project Documentation</span>
+
+        <small>Today</small>
+
+    </div>
+
+    <div class="task-item">
+
+        <input type="checkbox">
+
+        <span>Review Team Pull Requests</span>
+
+        <small>Tomorrow</small>
+
+    </div>
+
+    <div class="task-item">
+
+        <input type="checkbox">
+
+        <span>Prepare Sprint Progress Report</span>
+
+        <small>Friday</small>
+
+    </div>
+
+</section>
+<!-- UPCOMING MEETINGS -->
+
+<section class="meetings-section" id="meetings">
+
+    <h2>Upcoming Meetings</h2>
+
+    <p>Scheduled meetings and collaboration sessions.</p>
+
+    <div class="meeting-card">
+
+        <h3>Project Review Meeting</h3>
+
+        <span>Today • 3:00 PM</span>
+
+    </div>
+
+    <div class="meeting-card">
+
+        <h3>Sprint Planning Session</h3>
+
+        <span>Tomorrow • 10:00 AM</span>
+
+    </div>
+
+    <div class="meeting-card">
+
+        <h3>Client Feedback Discussion</h3>
+
+        <span>Friday • 2:30 PM</span>
+
+    </div>
+
+</section>
+
+<section class="analytics-section" id="performance">
+
+    <div class="analytics-card">
+
+        <h2>Performance Analytics</h2>
+
+        <p>Weekly productivity overview.</p>
+
+       <div class="chart-placeholder">
+
+<div class="chart-item">
+<div class="bar bar1"></div>
+<span>Jan</span>
+</div>
+
+<div class="chart-item">
+<div class="bar bar2"></div>
+<span>Feb</span>
+</div>
+
+<div class="chart-item">
+<div class="bar bar3"></div>
+<span>Mar</span>
+</div>
+
+<div class="chart-item">
+<div class="bar bar4"></div>
+<span>Apr</span>
+</div>
+
+<div class="chart-item">
+<div class="bar bar5"></div>
+<span>May</span>
+</div>
+
+</div>
+
+    </div>
+
+    <div class="analytics-card">
+
+        <h2>Skill Progress</h2>
+
+        <p>Current development growth.</p>
+
+        <div class="metric">HTML - 95%</div>
+        <div class="metric">CSS - 92%</div>
+        <div class="metric">JavaScript - 88%</div>
+        <div class="metric">React - 80%</div>
+
+    </div>
+
+</section>
+<!-- ANNOUNCEMENTS -->
+
+<section class="announcements-section">
+
+    <h2>Team Announcements</h2>
+
+    <p>Latest updates from management and project teams.</p>
+
+    <div class="announcement-card">
+
+        📢 New Employee Engagement Program launched.
+
+    </div>
+
+    <div class="announcement-card">
+
+        🚀 Quarterly performance review scheduled next week.
+
+    </div>
+
+    <div class="announcement-card">
+
+        🎯 Corporate website redesign phase successfully completed.
+
+    </div>
+
+</section>
+
+    </main>
+
+</div>
+
+<script src="user-dashboard.js"></script>
+
+</body>
+</html>

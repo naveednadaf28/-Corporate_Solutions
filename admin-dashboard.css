@@ -1,0 +1,903 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f8fafc;
+    color:#1e293b;
+}
+
+/* ===================== */
+/* DASHBOARD LAYOUT */
+/* ===================== */
+
+.dashboard-container{
+    display:flex;
+    min-height:100vh;
+}
+
+/* ===================== */
+/* SIDEBAR */
+/* ===================== */
+
+.sidebar{
+    width:280px;
+    background:#ffffff;
+    border-right:1px solid #e5e7eb;
+    padding:25px;
+    position:sticky;
+    top:0;
+    height:100vh;
+}
+
+.logo-section{
+    text-align:center;
+}
+
+.logo-section img{
+    width:140px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.logo-section img:hover{
+
+    transform:scale(1.05) rotate(-4deg);
+}
+
+.sidebar ul{
+    list-style:none;
+    margin-top:50px;
+}
+
+.nav-item{
+    padding:16px 18px;
+    border-radius:14px;
+    margin-bottom:12px;
+    cursor:pointer;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-item:hover{
+
+    background:#eff6ff;
+
+    color:#2563eb;
+
+    transform:translateX(8px);
+
+}
+
+.active{
+    background:#2563eb;
+    color:white;
+    box-shadow:0 10px 25px rgba(37,99,235,.35);
+}
+
+.logout{
+    margin-top:40px;
+    color:#ef4444;
+}
+
+/* ===================== */
+/* MAIN CONTENT */
+/* ===================== */
+
+.main-content{
+    flex:1;
+    overflow-y:auto;
+}
+
+/* ===================== */
+/* TOPBAR */
+/* ===================== */
+
+.topbar{
+    background:#ffffff;
+    padding:20px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #e5e7eb;
+    position:sticky;
+    top:0;
+    z-index:10;
+}
+
+.search-box input{
+    width:320px;
+    padding:14px;
+    border:1px solid #d1d5db;
+    border-radius:12px;
+    outline:none;
+}
+
+.admin-profile{
+    background:#2563eb;
+    color:white;
+    padding:12px 20px;
+    border-radius:16px;
+    transition:.3s;
+cursor:pointer;
+}
+.admin-profile:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 15px 35px rgba(37,99,235,.15);
+
+}
+.admin-profile h4{
+    font-size:14px;
+}
+
+.admin-profile p{
+    font-size:12px;
+    opacity:.9;
+}
+
+/* ===================== */
+/* WELCOME */
+/* ===================== */
+
+.welcome-section{
+    padding:35px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:white;
+
+    border-radius:24px;
+
+    margin:20px 35px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.05);
+}
+.welcome-section::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:250px;
+
+    height:250px;
+
+    border-radius:50%;
+
+    background:
+    rgba(37,99,235,.08);
+
+    top:-100px;
+
+    right:-80px;
+
+    animation:
+    floatBlob 6s ease-in-out infinite;
+}
+
+.welcome-section::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:180px;
+
+    height:180px;
+
+    border-radius:50%;
+
+    background:
+    rgba(96,165,250,.10);
+
+    bottom:-80px;
+
+    left:-60px;
+
+    animation:
+    floatBlob 8s ease-in-out infinite;
+}
+
+.welcome-section h1{
+    font-size:2.5rem;
+    font-weight:700;
+}
+
+.welcome-section p{
+    margin-top:10px;
+    color:#64748b;
+    line-height:1.8;
+}
+
+/* ===================== */
+/* KPI CARDS */
+/* ===================== */
+
+.stats-grid{
+    padding:0 35px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.stat-card{
+    background:white;
+    padding:25px;
+    border-radius:22px;
+    box-shadow:0 10px 25px rgba(0,0,0,.06);
+    transition:.4s ease;
+     animation:
+    cardFade .8s ease forwards;
+    border:1px solid #eef2ff;
+    cursor:pointer;
+}
+
+/* .stat-card:hover{
+transform:translateY(-10px);
+box-shadow:0 20px 40px rgba(37,99,235,.15);
+} */
+
+.stat-card:hover{
+
+transform:translateY(-8px);
+
+background:linear-gradient(
+135deg,
+#2563eb,
+#60a5fa
+);
+
+box-shadow:0 20px 45px rgba(37,99,235,.35);
+
+}
+
+.stat-card:hover h3,
+.stat-card:hover h2,
+.stat-card:hover p{
+
+color:white;
+
+}
+
+.stat-card h3{
+    color:#64748b;
+    font-size:15px;
+}
+
+.stat-card h2{
+    margin-top:15px;
+    color:#2563eb;
+    font-size:2rem;
+}
+
+.stat-card p{
+    margin-top:10px;
+    color:#10b981;
+}
+
+/* ===================== */
+/* ANALYTICS */
+/* ===================== */
+
+.analytics-section{
+
+    padding:0 35px 35px;
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:20px;
+}
+
+.analytics-card{
+    background:white;
+
+    padding:25px;
+
+    border-radius:22px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.06);
+
+    transition:.4s ease;
+
+    border:1px solid #eef2ff;
+
+    transition:0.3s;
+}
+.analytics-card:hover{
+
+    transform:
+    translateY(-10px);
+
+    box-shadow:
+    0 20px 45px rgba(37,99,235,.15);
+   transform:translateY(-6px);
+}
+
+.analytics-card h2{
+    margin-bottom:10px;
+}
+
+.analytics-card p{
+    color:#64748b;
+}
+
+.chart-placeholder{
+    margin-top:20px;
+    height:250px;
+    border-radius:16px;
+    background:#eff6ff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#2563eb;
+    font-weight:600;
+}
+
+/* ===================== */
+/* CONTENT SECTIONS */
+/* ===================== */
+
+.content-section{
+    margin:0 35px 30px;
+    background:white;
+    padding:25px;
+    border-radius:22px;
+    box-shadow:0 10px 25px rgba(0,0,0,.06);
+    transition:0.3s;
+}
+
+.content-section:hover{
+transform:translateY(-5px);
+box-shadow:0 20px 40px rgba(0,0,0,.08);
+}
+
+.content-section h2{
+    margin-bottom:10px;
+}
+
+.content-section p{
+    color:#64748b;
+    line-height:1.8;
+}
+
+/* ===================== */
+/* RECENT ACTIVITY */
+/* ===================== */
+
+.recent-activity{
+    margin:0 35px 40px;
+}
+
+.recent-activity h2{
+    margin-bottom:20px;
+    position:relative;
+
+    display:inline-block;
+}
+.recent-activity h2::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:60%;
+
+    height:4px;
+
+    background:#2563eb;
+
+    left:0;
+
+    bottom:-8px;
+
+    border-radius:10px;
+}
+
+.activity-card{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    margin-bottom:15px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.06);
+
+    border-left:5px solid #2563eb;
+
+    transition:0.3s;
+}
+.activity-card:hover{
+
+    transform:translateX(10px);
+
+
+    box-shadow:
+    0 15px 35px rgba(37,99,235,.15);
+
+}
+
+/* ===================== */
+/* RESPONSIVE */
+/* ===================== */
+
+@media(max-width:1100px){
+
+    .stats-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .analytics-section{
+        grid-template-columns:1fr;
+    }
+}
+
+@media(max-width:768px){
+
+    .dashboard-container{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+        height:auto;
+        position:relative;
+    }
+
+    .topbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .search-box input{
+        width:100%;
+    }
+
+    .stats-grid{
+        grid-template-columns:1fr;
+    }
+
+    .welcome-section h1{
+        font-size:2rem;
+    }
+}
+
+/* ===================== */
+/* ADMIN PROFILE UPGRADE */
+/* ===================== */
+
+.admin-profile{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    background:white;
+    padding:10px 16px;
+    border-radius:16px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    color:#1e293b;
+}
+
+.avatar{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:#2563eb;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:700;
+    font-size:18px;
+}
+
+.profile-info h4{
+    margin:0;
+    font-size:14px;
+}
+
+.profile-info p{
+    margin:0;
+    font-size:12px;
+    color:#64748b;
+}
+
+/* ===================== */
+/* ANALYTICS CHART */
+/* ===================== */
+
+.chart-placeholder{
+
+margin-top:20px;
+
+height:250px;
+
+border-radius:16px;
+
+background:#eff6ff;
+
+display:flex;
+
+justify-content:center;
+
+align-items:flex-end;
+
+gap:20px;
+
+padding-bottom:20px;
+
+}
+
+.bar{
+    width:40px;
+    border-radius:12px 12px 0 0;
+    background:linear-gradient(
+        to top,
+        #2563eb,
+        #60a5fa
+    );
+    transition:.3s;
+cursor:pointer;
+}
+
+.bar:hover{
+
+transform:translateY(-12px);
+
+filter:brightness(1.1);
+
+
+}
+
+.bar1{
+    height:90px;
+}
+
+.bar2{
+    height:160px;
+}
+
+.bar3{
+    height:120px;
+}
+
+.bar4{
+    height:200px;
+}
+
+.bar5{
+    height:140px;
+}
+
+/* ===================== */
+/* DEPARTMENT METRICS */
+/* ===================== */
+
+.metrics{
+
+display:flex;
+
+flex-direction:column;
+
+gap:12px;
+
+align-items:stretch;
+
+margin-top:30px;
+
+}
+
+.metric{
+
+background:#eff6ff;
+
+padding:12px;
+
+border-radius:12px;
+
+color:#2563eb;
+
+font-weight:600;
+
+transition:.3s;
+
+cursor:pointer;
+
+}
+
+.metric:hover{
+
+transform:translateX(8px);
+
+background:#dbeafe;
+
+}
+
+/* ===================== */
+/* BETTER ACTIVITY CARDS */
+/* ===================== */
+
+.activity-card{
+    transition:.3s;
+}
+
+.activity-card:hover{
+    transform:translateX(8px);
+}
+
+
+.project-list{
+    margin-top:25px;
+    display:grid;
+    gap:20px;
+}
+
+.project-card{
+    background:#f8fafc;
+    padding:20px;
+    border-radius:14px;
+}
+
+.project-card h4{
+    margin-bottom:12px;
+}
+.project-card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 15px 35px rgba(37,99,235,.15);
+
+}
+
+.progress-bar{
+    width:100%;
+    height:12px;
+    background:#e5e7eb;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress{
+    height:100%;
+    background:linear-gradient(90deg,#2563eb,#60a5fa);
+    width:0;
+    transition:2s ease;
+}
+
+.progress80{
+    width:80%;
+}
+
+.progress90{
+    width:90%;
+}
+
+.progress70{
+    width:70%;
+}
+
+.project-card span{
+    display:block;
+    margin-top:10px;
+    color:#64748b;
+}
+
+.employee-grid{
+    margin-top:25px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.employee-card{
+    background:#f8fafc;
+    padding:25px;
+    border-radius:18px;
+    text-align:center;
+    transition:.3s;
+}
+
+.employee-card:hover{
+    transform:translateY(-8px);
+    background:linear-gradient(
+135deg,
+#2563eb,
+#60a5fa
+);
+box-shadow:0 20px 45px rgba(37,99,235,.35);
+}
+
+.employee-card:hover h1,
+.employee-card:hover h3,
+.employee-card:hover p{
+
+color:white;
+
+}
+
+.employee-card h3{
+    color:#64748b;
+    font-size:15px;
+}
+
+.employee-card h1{
+    color:#2563eb;
+    margin:12px 0;
+    font-size:2.2rem;
+}
+
+.employee-card p{
+    color:#64748b;
+}
+
+@media(max-width:1000px){
+
+    .employee-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:600px){
+
+    .employee-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+
+.insight-grid{
+    margin-top:25px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.insight-card{
+    background:linear-gradient(135deg,#2563eb,#3b82f6);
+    color:white;
+    padding:25px;
+    border-radius:20px;
+    transition:.3s;
+}
+
+.insight-card:hover{
+    transform:translateY(-6px);
+}
+
+.insight-card h4{
+    font-size:15px;
+    opacity:.9;
+}
+
+.insight-card h1{
+    margin:15px 0;
+    font-size:2.2rem;
+}
+
+.insight-card span{
+    opacity:.9;
+}
+
+@media(max-width:900px){
+
+    .insight-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+@keyframes floatBlob{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(20px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+/* ===================== */
+/* PAGE LOAD ANIMATION */
+/* ===================== */
+
+.main-content{
+
+    animation:
+    pageFade .8s ease;
+}
+
+@keyframes pageFade{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateY(20px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateY(0);
+    }
+
+}
+.stat-card:nth-child(2){
+
+    animation-delay:.15s;
+}
+
+.stat-card:nth-child(3){
+
+    animation-delay:.3s;
+}
+
+.stat-card:nth-child(4){
+
+    animation-delay:.45s;
+}
+
+@keyframes cardFade{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateY(40px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateY(0);
+    }
+
+}
+.chart-item{
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+gap:8px;
+
+}
+
+.chart-item span{
+
+font-size:12px;
+
+font-weight:600;
+
+color:#64748b;
+
+}

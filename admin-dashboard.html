@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corporate Solutions | Administrator Dashboard</title>
+
+    <link rel="stylesheet" href="admin-dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="logo-section">
+                <a href="admin-dashboard.html">
+                    <img src="log.png" alt="Corporate Solutions Logo">
+                </a>
+            </div>
+
+            <nav>
+
+                <ul>
+
+                   <li class="nav-item active" onclick="scrollToSection('top')">
+Dashboard
+</li>
+
+<li class="nav-item" onclick="scrollToSection('operations')">
+Operations Center
+</li>
+
+<li class="nav-item" onclick="scrollToSection('people')">
+People Management
+</li>
+
+<li class="nav-item" onclick="scrollToSection('insights')">
+Business Insights
+</li>
+
+                    <!-- <li class="nav-item logout">
+                        Logout
+                    </li> -->
+
+                    <li class="nav-item logout"
+onclick="window.location.href='index.html'">
+    Logout
+</li>
+
+                </ul>
+
+            </nav>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content">
+
+            <!-- TOP BAR -->
+
+            <header class="topbar">
+
+                <div class="search-box">
+
+                    <input
+                        type="text"
+                        placeholder="Search projects, employees, reports..."
+                    >
+
+                </div>
+               <div class="admin-profile">
+
+                   <div class="avatar">
+                     A
+                      </div>
+
+              <div class="profile-info">
+
+                   <h4>Admin</h4>
+
+                    <p>admin@stackly.com</p>
+
+               </div>
+
+            </div>
+
+            </header>
+
+            <!-- WELCOME -->
+
+            <section class="welcome-section" id="top">
+
+                <h1>
+                    Corporate Command Center
+                </h1>
+
+                <p>
+                    Monitor operations, workforce performance and business growth from a single intelligent dashboard.
+                </p>
+
+            </section>
+
+            <!-- KPI CARDS -->
+
+            <section class="stats-grid">
+
+                <div class="stat-card">
+
+                    <h3>
+                        Active Projects
+                    </h3>
+
+                  <h2 class="counter" data-target="124">
+0
+</h2>
+
+                    <p>
+                        +12% this month
+                    </p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h3>
+                        Total Employees
+                    </h3>
+
+                   <h2 class="counter" data-target="865">
+0
+</h2>
+
+                    <p>
+                        +8% workforce growth
+                    </p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h3>
+                        Revenue Growth
+                    </h3>
+
+                    <h2>
+                        $2.5M
+                    </h2>
+
+                    <p>
+                        +18% increase
+                    </p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h3>
+                        Client Satisfaction
+                    </h3>
+
+                   <h2 class="counter" data-target="98">
+0
+</h2>
+
+                    <p>
+                        Excellent rating
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- ANALYTICS SECTION -->
+
+            <section class="analytics-section">
+
+                <div class="analytics-card">
+
+                    <h2>
+                        Performance Analytics
+                    </h2>
+
+                    <p>
+                        Monthly operational performance overview.
+                    </p>
+
+                 <div class="chart-placeholder">
+
+<div class="chart-item">
+<div class="bar bar1"></div>
+<span>Jan</span>
+</div>
+
+<div class="chart-item">
+<div class="bar bar2"></div>
+<span>Feb</span>
+</div>
+
+<div class="chart-item">
+<div class="bar bar3"></div>
+<span>Mar</span>
+</div>
+
+<div class="chart-item">
+<div class="bar bar4"></div>
+<span>Apr</span>
+</div>
+
+<div class="chart-item">
+<div class="bar bar5"></div>
+<span>May</span>
+</div>
+
+</div>
+
+                </div>
+
+                <div class="analytics-card">
+
+                    <h2>
+                        Department Efficiency
+                    </h2>
+
+                    <p>
+                        Track workforce productivity and engagement.
+                    </p>
+
+                   <div class="chart-placeholder metrics">
+
+    <div class="metric">
+        HR - 92%
+    </div>
+
+    <div class="metric">
+        Finance - 88%
+    </div>
+
+    <div class="metric">
+        Marketing - 84%
+    </div>
+
+    <div class="metric">
+        Sales - 96%
+    </div>
+
+    <div class="metric">
+        IT - 91%
+    </div>
+
+</div>
+
+                </div>
+
+            </section>
+
+            <!-- OPERATIONS CENTER -->
+
+         <section class="content-section" id="operations">
+
+    <h2>Operations Center</h2>
+
+    <p>
+        Live project execution and department performance.
+    </p>
+
+    <div class="project-list">
+
+        <div class="project-card">
+
+            <h4>Website Redesign</h4>
+
+            <div class="progress-bar">
+                <div class="progress progress80"></div>
+            </div>
+
+            <span>80% Complete</span>
+
+        </div>
+
+        <div class="project-card">
+
+            <h4>CRM Migration</h4>
+
+            <div class="progress-bar">
+                <div class="progress progress90"></div>
+            </div>
+
+            <span>90% Complete</span>
+
+        </div>
+
+        <div class="project-card">
+
+            <h4>Mobile Application</h4>
+
+            <div class="progress-bar">
+                <div class="progress progress70"></div>
+            </div>
+
+            <span>70% Complete</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+            <!-- PEOPLE MANAGEMENT -->
+
+            <section class="content-section" id="people">
+
+    <h2>People Management</h2>
+
+    <p>
+        Workforce overview across major departments.
+    </p>
+
+    <div class="employee-grid">
+
+        <div class="employee-card">
+            <h3>Human Resources</h3>
+            <h1>65</h1>
+            <p>Employees</p>
+        </div>
+
+        <div class="employee-card">
+            <h3>Finance</h3>
+            <h1>110</h1>
+            <p>Employees</p>
+        </div>
+
+        <div class="employee-card">
+            <h3>Marketing</h3>
+            <h1>120</h1>
+            <p>Employees</p>
+        </div>
+
+        <div class="employee-card">
+            <h3>IT Department</h3>
+            <h1>210</h1>
+            <p>Employees</p>
+        </div>
+
+    </div>
+
+</section>
+
+            <!-- BUSINESS INSIGHTS -->
+
+           <section class="content-section" id="insights">
+
+    <h2>Business Insights</h2>
+
+    <p>
+        Key business performance indicators and growth opportunities.
+    </p>
+
+    <div class="insight-grid">
+
+        <div class="insight-card">
+
+            <h4>Revenue Growth</h4>
+
+            <h1>+18%</h1>
+
+            <span>This Quarter</span>
+
+        </div>
+
+        <div class="insight-card">
+
+            <h4>Customer Growth</h4>
+
+            <h1>+12%</h1>
+
+            <span>New Clients</span>
+
+        </div>
+
+        <div class="insight-card">
+
+            <h4>Lead Conversion</h4>
+
+            <h1>76%</h1>
+
+            <span>Sales Efficiency</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+            <!-- RECENT ACTIVITIES -->
+
+            <section class="recent-activity">
+
+                <h2>
+                    Recent Activity
+                </h2>
+
+                <div class="activity-card">
+🟢 New Corporate Website Project Assigned
+</div>
+
+<div class="activity-card">
+🟡 Quarterly Financial Report Generated
+</div>
+
+<div class="activity-card">
+🔵 Employee Productivity Increased By 15%
+</div>
+
+<div class="activity-card">
+🟣 Client Success Review Completed
+</div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="admin-dashboard.js"></script>
+
+</body>
+
+</html>

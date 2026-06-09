@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corporate Solutions | Sign In</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Main Container -->
+    <div class="main-container">
+
+        <!-- Left Section -->
+        <div class="left-section">
+
+            <!-- Logo -->
+            <div class="logo-container">
+              <a href="index.html">
+              <img src="logo.png" alt="Logo">
+             </a>
+            </div>
+
+            <!-- Hero Content -->
+            <div class="hero-content">
+
+                <h1>
+                    Empowering Modern
+                    <span>Corporate Teams</span>
+                </h1>
+
+                <p>
+                    Streamline operations, manage projects,
+                    boost productivity and drive business growth
+                    with one powerful corporate platform.
+                </p>
+
+            </div>
+
+            <!-- Feature Cards -->
+            <div class="feature-cards">
+
+                <div class="feature-card">
+                    <h3>Smart Project Management</h3>
+                    <p>
+                        Organize tasks, teams and workflows efficiently.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Real-Time Collaboration</h3>
+                    <p>
+                        Connect departments and improve communication.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Business Analytics</h3>
+                    <p>
+                        Gain valuable insights using reports and dashboards.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Right Section -->
+        <div class="right-section">
+
+            <div class="auth-container">
+
+                <!-- Logo -->
+                <div class="auth-logo">
+                    <img src="log.png" alt="Logo">
+                </div>
+
+                <!-- Tabs -->
+                <div class="auth-tabs">
+
+                    <button id="signInTab">
+                        Sign In
+                    </button>
+
+                    <button id="signUpTab">
+                        Sign Up
+                    </button>
+
+                </div>
+
+                <!-- ========================= -->
+                <!-- SIGN IN FORM -->
+                <!-- ========================= -->
+
+                <div id="signInForm">
+
+                    <h2>Welcome Back</h2>
+
+                    <!-- Role -->
+                    <div class="form-group">
+                        <label>Select Role</label>
+
+                        <select id="signinRole" required>
+                            <option value="">Choose Role</option>
+                            <option value="administrator">Administrator</option>
+                            <option value="user">User</option>
+                        </select>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label>Work Email Address</label>
+
+                        <input
+                            type="email"
+                            id="signinEmail"
+                            placeholder="example@company.com"
+                        >
+                    </div>
+
+                    <!-- Password -->
+                    <div class="form-group">
+                        <label>Password</label>
+
+                        <input
+                            type="password"
+                            id="signinPassword"
+                            placeholder="Enter your password"
+                        >
+                    </div>
+
+                    <!-- Remember + Forgot -->
+                    <div class="form-options">
+
+                        <label>
+                            <input type="checkbox">
+                            Remember Me
+                        </label>
+
+                        <a href="#">
+                            Forgot Password?
+                        </a>
+
+                    </div>
+
+                    <!-- Button -->
+                    <button id="signinBtn">
+                        Sign In
+                    </button>
+
+                    <p>
+                      Don't have an account?
+                     <a href="#" id="goToSignup">Sign Up</a>
+                    </p>
+
+                </div>
+
+                <!-- ========================= -->
+                <!-- SIGN UP FORM -->
+                <!-- ========================= -->
+
+                <div id="signUpForm">
+
+                    <h2>Create Account</h2>
+
+                    <!-- Full Name -->
+                    <div class="form-group">
+                        <label>Full Name</label>
+
+                        <input
+                            type="text"
+                            placeholder="Enter your full name"
+                        >
+                    </div>
+
+                    <!-- Role -->
+                    <div class="form-group">
+                        <label>Select Role</label>
+
+                        <select>
+                            <option value="">Choose Role</option>
+                            <option value="administrator">Administrator</option>
+                            <option value="user">User</option>
+                        </select>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label>Work Email Address</label>
+
+                        <input
+                            type="email"
+                            placeholder="example@company.com"
+                        >
+                    </div>
+
+                    <!-- Department -->
+                    <div class="form-group">
+                        <label>Department</label>
+
+                        <input
+                            type="text"
+                            placeholder="HR, Finance, Marketing"
+                        >
+                    </div>
+
+                    <!-- Password -->
+                    <div class="form-group">
+                        <label>Password</label>
+
+                        <input
+                            type="password"
+                            placeholder="Create Password"
+                        >
+                    </div>
+
+                    <!-- Button -->
+                    <button id="signupBtn">
+                        Create Account
+                    </button>
+
+                   <p>
+                     Already have an account?
+                    <a href="#" id="goToSignin">Sign In</a>
+                   </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
