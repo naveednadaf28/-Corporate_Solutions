@@ -985,6 +985,28 @@ display:block;
 width:100%;
 text-align:left;
 }
+.sidebar .nav-item{
+font-size:18px;
+font-weight:700;
+color:#1e293b;
+padding:18px 0;
+border-bottom:1px solid #d1d5db;
+border-radius:0;
+background:none !important;
+box-shadow:none !important;
+}
+
+.sidebar .nav-item:hover{
+background:none !important;
+color:#1e293b !important;
+transform:none !important;
+}
+
+.sidebar .active{
+background:none !important;
+color:#1e293b !important;
+box-shadow:none !important;
+}
 }
 
 .logout{

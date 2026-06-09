@@ -1,12 +1,38 @@
+// function scrollToSection(sectionId){
+
+//     document
+//     .getElementById(sectionId)
+//     .scrollIntoView({
+//         behavior:"smooth"
+//     });
+
+// }
+
+
+
 function scrollToSection(sectionId){
 
-    document
-    .getElementById(sectionId)
-    .scrollIntoView({
-        behavior:"smooth"
-    });
+const section = document.getElementById(sectionId);
+
+if(section){
+
+document.querySelector(".sidebar")
+.classList.remove("active");
+
+setTimeout(() => {
+
+section.scrollIntoView({
+behavior:"smooth",
+block:"start"
+});
+
+}, 100);
 
 }
+
+}
+
+
 
 const counters = document.querySelectorAll(".counter");
 
@@ -63,3 +89,8 @@ this.classList.add("active");
 });
 
 });
+
+
+
+
+
