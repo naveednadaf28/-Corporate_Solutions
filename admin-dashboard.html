@@ -10,7 +10,29 @@
 </head>
 
 <body>
+    <div class="mobile-header">
 
+    <button id="menuBtn">
+        ☰
+    </button>
+
+     <div class="mobile-admin-profile">
+
+        <div class="avatar">
+            A
+        </div>
+
+        <div class="profile-info">
+
+            <h4>Admin</h4>
+
+            <p>admin@stackly.com</p>
+
+        </div>
+
+    </div>
+
+</div>
     <div class="dashboard-container">
 
         <!-- SIDEBAR -->
@@ -43,9 +65,7 @@ People Management
 Business Insights
 </li>
 
-                    <!-- <li class="nav-item logout">
-                        Logout
-                    </li> -->
+                  
 
                     <li class="nav-item logout"
 onclick="window.location.href='index.html'">
@@ -57,6 +77,46 @@ onclick="window.location.href='index.html'">
             </nav>
 
         </aside>
+
+        <div class="mobile-overlay" id="mobileOverlay">
+
+    <div class="mobile-menu">
+
+         <div class="mobile-menu-header">
+
+        <img src="log.png" alt="Stackly Logo">
+
+        <button id="closeBtn">✕</button>
+
+    </div>
+
+        <ul>
+
+            <li onclick="scrollToSection('top')">
+                Dashboard
+            </li>
+
+            <li onclick="scrollToSection('operations')">
+                Operations Center
+            </li>
+
+            <li onclick="scrollToSection('people')">
+                People Management
+            </li>
+
+            <li onclick="scrollToSection('insights')">
+                Business Insights
+            </li>
+
+            <li onclick="window.location.href='index.html'">
+                Logout
+            </li>
+
+        </ul>
+
+    </div>
+
+</div>
 
         <!-- MAIN CONTENT -->
 

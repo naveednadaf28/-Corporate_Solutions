@@ -40,3 +40,26 @@ counter.innerText = target;
 updateCounter();
 
 });
+function toggleMenu(){
+
+document
+.querySelector(".sidebar")
+.classList.toggle("active");
+
+}
+
+const navItems = document.querySelectorAll(".nav-item");
+
+navItems.forEach(item => {
+
+item.addEventListener("click", function(){
+
+navItems.forEach(nav =>
+nav.classList.remove("active")
+);
+
+this.classList.add("active");
+
+});
+
+});

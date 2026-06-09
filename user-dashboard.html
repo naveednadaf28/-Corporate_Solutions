@@ -13,7 +13,26 @@
 </head>
 
 <body>
+<div class="mobile-header">
 
+    <button class="menu-btn" onclick="toggleMenu()">
+        ☰
+    </button>
+
+   <div class="mobile-user">
+
+    <div class="mobile-avatar">
+        U
+    </div>
+
+    <div>
+        <strong>User</strong>
+        <p>user@stackly.com</p>
+    </div>
+
+</div>
+
+</div>
 <div class="dashboard-container">
 
     <!-- SIDEBAR -->
@@ -29,6 +48,10 @@
             </a>
 
         </div>
+
+        <button class="close-btn" onclick="toggleMenu()">
+    ✕
+</button>
 
         <ul>
 
@@ -47,9 +70,7 @@
 <li class="nav-item" onclick="scrollToSection('performance')">
     Performance
 </li>
-            <!-- <li class="nav-item logout">
-                Logout
-            </li> -->
+           
 
             <li class="nav-item logout"
 onclick="window.location.href='index.html'">
@@ -75,7 +96,7 @@ onclick="window.location.href='index.html'">
 
             </div>
 
-            <div class="user-profile">
+             <div class="user-profile">
 
                 <div class="avatar">
                     U
@@ -89,7 +110,7 @@ onclick="window.location.href='index.html'">
 
                 </div>
 
-            </div>
+            </div> 
 
         </header>
 
