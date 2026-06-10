@@ -174,6 +174,16 @@ font-size:2.5rem;
 margin-top:10px;
 color:#64748b;
 }
+
+@media(max-width:768px){
+
+.welcome-section p{
+margin-bottom:25px;
+}
+
+}
+
+
 /* USER KPI CARDS */
 
 .stats-grid{
@@ -1136,6 +1146,33 @@ box-shadow:none;
 color:black;
 font-size:18px;
 margin-bottom:20px;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.mobile-logo{
+display:none;
+}
+
+@media(max-width:768px){
+
+.mobile-logo{
+display:block;
+width:110px;
+height:auto;
 }
 
 }
